@@ -3,6 +3,9 @@ The `tekmar-packetserv` Add-On is tested on a Raspberry Pi 3A+ with 512MB RAM ru
 You can run the `tekmar-packetserv` outside of Home Assistant if you want, but the Add-On method is used to keep everything in the same ecosystem so that anyone who wants to use it doesn't need to work outside of Home Assistant.
 
 ### Home Assistant Minimum Configuration
+
+Install the Home Assistant Add-on: File editor
+
 File: `/config/configuration.yaml`
 
     # Disable the default setup of Home Assistant
@@ -20,4 +23,4 @@ File: `/config/configuration.yaml`
     #script: !include scripts.yaml
     #scene: !include scenes.yaml
 
-For more information on the Home Assistant `default_config:` see: https://www.home-assistant.io/integrations/default_config/
+For more information on `default_config:` see: https://www.home-assistant.io/integrations/default_config/
