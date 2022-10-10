@@ -1,8 +1,8 @@
-The `tekmar-packetserv` Add-On is tested on a Raspberry Pi 3A+ with 512MB RAM running the Home Assistant OS. In order to use Home Assistant on small platform like the Pi 3A+, a minimal `configuration.yaml` file is recommended to disable unnecessary things.
+The `tekmar-packetserv` Add-On is tested on a Raspberry Pi 3A+ with 512MB RAM running the Home Assistant OS. In order to use Home Assistant on small platform like the Pi 3A+, a minimum `configuration.yaml` file is recommended to disable unnecessary things and save resources.
 
 You can run the `tekmar-packetserv` outside of Home Assistant if you want, but the Add-On method is used to keep everything in the same ecosystem so that anyone who wants to use it doesn't need to work outside of Home Assistant.
 
-### Home Assistant Minimal Config
+### Home Assistant Minimum Configuration
 File: `/config/configuration.yaml`
 
     # Disable the default setup of Home Assistant
