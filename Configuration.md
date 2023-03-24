@@ -8,9 +8,27 @@ To configure the add-on select your serial port or USB serial adapter.
 
 Optionally configure the IP access list to limit connections to a specific host or network.
 
-Enable external network access for the integration by exposing port 3000 in network settings.
+### If you are running the add-on on the same system as the integration
+
+Use the hostname value shown after starting the add-on to configure the integration. This will always be on port 3000.
+
+<img width="730" alt="Screenshot 2023-03-24 at 11 04 16 AM" src="https://user-images.githubusercontent.com/48533968/227605726-4de12f42-ce95-43d0-a64f-e1f402bf2cbe.png">
+
+Use that hostname to configure the integration:
+
+<img width="491" alt="Screenshot 2023-03-24 at 11 05 04 AM" src="https://user-images.githubusercontent.com/48533968/227606039-0e521a1a-79f8-49c2-86a9-3ab5704b4d16.png">
+
+### If you are running the add-on on a separate system than the integration
+
+Enable external network access for the integration by exposing port 3000 (or a different port of your choice) in network settings.
 
 <img width="656" alt="Screenshot 2023-03-24 at 10 38 33 AM" src="https://user-images.githubusercontent.com/48533968/227600229-8298a37c-6465-4f88-9392-f71cb27afa6e.png">
+
+Use the IP address of the packet server to configure the integration:
+
+<img width="491" alt="Screenshot 2023-03-24 at 11 11 43 AM" src="https://user-images.githubusercontent.com/48533968/227606543-44e161c6-c624-4920-9ffb-a544fb640a2f.png">
+
+
 
 ## Home Assistant Minimum Configuration
 If you run the add-on on a separate, dedicated HA instance the following minimum configuration is recommended
