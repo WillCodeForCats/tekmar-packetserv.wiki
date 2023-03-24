@@ -20,9 +20,11 @@ Use that hostname to configure the integration:
 
 ### If you are running the add-on on a separate system than the integration
 
-Enable external network access for the integration by exposing port 3000 (or a different port of your choice) in network settings.
+Turn on **Show disabled ports** and enable external network access for the integration by entering a port number for external access (you can use port 3000 or a different port number of your choice) in network settings.
 
-<img width="656" alt="Screenshot 2023-03-24 at 10 38 33 AM" src="https://user-images.githubusercontent.com/48533968/227600229-8298a37c-6465-4f88-9392-f71cb27afa6e.png">
+You can also limit what IP addresses are allowed to connect to the packet server with the **Allow IP Access** setting for security.
+
+<img width="629" alt="Screenshot 2023-03-24 at 11 18 55 AM" src="https://user-images.githubusercontent.com/48533968/227607954-5e9b8a22-3859-4511-a95c-eaa54c53c388.png">
 
 Use the IP address of the packet server to configure the integration:
 
