@@ -6,5 +6,8 @@ OR
 2. Click on the menu and go to **Repositories** to bring up the manage add-on repositories window.
 3. Add this URL as an additional repository: `https://github.com/WillCodeForCats/tekmar-packetserv`
 4. Find the "Tekmar Packet Server" add-on and click the "INSTALL" button.
+
+Read about configuration: [tekmar-packetserv/wiki/Configuration](https://github.com/WillCodeForCats/tekmar-packetserv/wiki/Configuration)
+
 5. Configure the add-on and click on "START".
-6. Install the "Tekmar Gateway 482" integration from HACS or https://github.com/WillCodeForCats/tekmar-482
+6. Install the "Tekmar Gateway 482" integration from HACS or [WillCodeForCats/tekmar-482](https://github.com/WillCodeForCats/tekmar-482)
